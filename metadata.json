@@ -1,0 +1,5 @@
+{
+  "name": "수면 사이클 계산기",
+  "description": "과학적인 수면 주기를 바탕으로 최적의 기상 시간을 추천해주는 앱입니다.",
+  "requestFramePermissions": []
+}
